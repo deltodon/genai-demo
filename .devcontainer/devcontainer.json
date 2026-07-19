@@ -21,7 +21,9 @@
         "terminal.integrated.defaultProfile.linux": "bash",
         "markdown-preview-github-styles.darkTheme": "light",
         "workbench.secondarySideBar.defaultVisibility": "hidden",
-        "claudeCode.useTerminal": true
+        "claudeCode.useTerminal": true,
+        "python.terminal.activateEnvironment": false,
+        "python.terminal.activateEnvInCurrentTerminal": false
       },
       "extensions": [
         "ms-python.python",
